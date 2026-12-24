@@ -1,7 +1,7 @@
 {
-  "name": "Switch Ports",
+  "name": "Switch and Switch 2 Ports to iOS",
   "identifier": "com.personal.switchports",
-  "subtitle": "Personal app collection",
+  "subtitle": "Made with NxNative",
   "description": "A personal catalogue of app entries.",
   "tintColor": "#6495ED",
   "apps": [
@@ -60,7 +60,7 @@
           "size": 3736000000
         }
       ],
-      "iconURL": "https://www.mobygames.com/images/covers/l/747112-hades-nintendo-switch-front-cover.jpg"
+      "iconURL": "https://cdn.igm.gg/PROD/202510/f32023ed/orig.jpg"
     },
     {
       "name": "Hades II",
@@ -98,7 +98,7 @@
           "size": 6644000000
         }
       ],
-      "iconURL": "https://tinfoil.media/i/01004D300C5AE000/0/0/"
+      "iconURL": "https://tinfoil.media/ti/01004D300C5AE000/0/0/"
     },
     {
       "name": "Luigi's Mansion 3",
@@ -250,7 +250,7 @@
           "size": 3054000000
         }
       ],
-      "iconURL": "https://tinfoil.media/i/010028600EBDA000/0/0/"
+      "iconURL": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https%3A/atum-img-lp1.cdn.nintendo.net/i/c/07208a5a38954c938fbed6c2e02f3ce0_1024"
     },
     {
       "name": "Super Mario Bros. Wonder",
@@ -345,7 +345,7 @@
           "size": 4171000000
         }
       ],
-      "iconURL": "https://tinfoil.media/i/01006BB00C6F0000/0/0/"
+      "iconURL": "https://tinfoil.media/i/01006BB00C6F0000/0/0/b0b0b2d150830b70b5bb259cdabefe21d2009b55cbd58854cf6a897587249054"
     }
   ],
   "iconURL": "https://img.icons8.com/nolan/1200/nintendo-switch-logo.jpg"
