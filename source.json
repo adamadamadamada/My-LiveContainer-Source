@@ -1,14 +1,14 @@
 {
-  "name": "Switch/Switch 2 Ports to iOS",
+  "name": "Switch Ports",
   "identifier": "com.personal.switchports",
-  "subtitle": "Made with NxNative",
+  "subtitle": "Personal app collection",
   "description": "A personal catalogue of app entries.",
   "tintColor": "#6495ED",
   "apps": [
     {
       "name": "Donkey Kong Bananza",
       "bundleIdentifier": "org.nxnative.040074a01bf12000",
-      "developerName": "Switch Ports",
+      "developerName": "9.85 GB",
       "localizedDescription": "Donkey Kong Bananza — personal catalogue entry.",
       "version": "3.1.0",
       "versionDate": "2026-12-24",
@@ -27,7 +27,7 @@
     {
       "name": "Donkey Kong Country: Tropical Freeze",
       "bundleIdentifier": "org.nxnative.0100c1f0051b6000",
-      "developerName": "Switch Ports",
+      "developerName": "7.22 GB",
       "localizedDescription": "Donkey Kong Country: Tropical Freeze — personal catalogue entry.",
       "version": "1.0.0",
       "versionDate": "2026-12-24",
@@ -46,7 +46,7 @@
     {
       "name": "Hades",
       "bundleIdentifier": "org.nxnative.0100535012974000",
-      "developerName": "Switch Ports",
+      "developerName": "3.74 GB",
       "localizedDescription": "Hades — personal catalogue entry.",
       "version": "1.0.0",
       "versionDate": "2026-12-24",
@@ -65,7 +65,7 @@
     {
       "name": "Hades II",
       "bundleIdentifier": "org.nxnative.0100a00019de0000",
-      "developerName": "Switch Ports",
+      "developerName": "3.78 GB",
       "localizedDescription": "Hades II — personal catalogue entry.",
       "version": "1.0.0",
       "versionDate": "2026-12-24",
@@ -84,7 +84,7 @@
     {
       "name": "Kirby and the Forgotten Land",
       "bundleIdentifier": "org.nxnative.01004d300c5ae000",
-      "developerName": "Switch Ports",
+      "developerName": "6.64 GB",
       "localizedDescription": "Kirby and the Forgotten Land — personal catalogue entry.",
       "version": "1.1.0",
       "versionDate": "2026-12-24",
@@ -103,7 +103,7 @@
     {
       "name": "Luigi's Mansion 3",
       "bundleIdentifier": "org.nxnative.0100dca0064a6000",
-      "developerName": "Switch Ports",
+      "developerName": "6.81 GB",
       "localizedDescription": "Luigi's Mansion 3 — personal catalogue entry.",
       "version": "1.4.0",
       "versionDate": "2026-12-24",
@@ -122,7 +122,7 @@
     {
       "name": "Mario Kart 8 Deluxe",
       "bundleIdentifier": "org.nxnative.0100152000022000",
-      "developerName": "Switch Ports",
+      "developerName": "11.46 GB",
       "localizedDescription": "Mario Kart 8 Deluxe — personal catalogue entry.",
       "version": "4.0.1",
       "versionDate": "2026-12-24",
@@ -141,7 +141,7 @@
     {
       "name": "Mario Party Superstars",
       "bundleIdentifier": "org.nxnative.01006fe013472000",
-      "developerName": "Switch Ports",
+      "developerName": "6.45 GB",
       "localizedDescription": "Mario Party Superstars — personal catalogue entry.",
       "version": "1.1.1",
       "versionDate": "2026-12-24",
@@ -160,7 +160,7 @@
     {
       "name": "Mario vs. Donkey Kong",
       "bundleIdentifier": "org.nxnative.0100b99019412000",
-      "developerName": "Switch Ports",
+      "developerName": "1.70 GB",
       "localizedDescription": "Mario vs. Donkey Kong — personal catalogue entry.",
       "version": "1.0.1",
       "versionDate": "2026-12-24",
@@ -179,7 +179,7 @@
     {
       "name": "Mega Man 11",
       "bundleIdentifier": "org.nxnative.0100b0c0086b0000",
-      "developerName": "Switch Ports",
+      "developerName": "3.08 GB",
       "localizedDescription": "Mega Man 11 — personal catalogue entry.",
       "version": "1.0.0",
       "versionDate": "2026-12-24",
@@ -198,7 +198,7 @@
     {
       "name": "Metroid Dread",
       "bundleIdentifier": "org.nxnative.010093801237c000",
-      "developerName": "Switch Ports",
+      "developerName": "4.52 GB",
       "localizedDescription": "Metroid Dread — personal catalogue entry.",
       "version": "2.1.0",
       "versionDate": "2026-12-24",
@@ -217,7 +217,7 @@
     {
       "name": "Pokémon Legends: Arceus",
       "bundleIdentifier": "org.nxnative.01001f5010dfa000",
-      "developerName": "Switch Ports",
+      "developerName": "4.33 GB",
       "localizedDescription": "Pokémon Legends: Arceus — personal catalogue entry.",
       "version": "1.1.1",
       "versionDate": "2026-12-24",
@@ -236,7 +236,7 @@
     {
       "name": "Super Mario 3D World + Bowser's Fury",
       "bundleIdentifier": "org.nxnative.010028600ebda000",
-      "developerName": "Switch Ports",
+      "developerName": "3.05 GB",
       "localizedDescription": "Super Mario 3D World + Bowser's Fury — personal catalogue entry.",
       "version": "1.2.2",
       "versionDate": "2026-12-24",
@@ -255,7 +255,7 @@
     {
       "name": "Super Mario Bros. Wonder",
       "bundleIdentifier": "org.nxnative.010015100b514000",
-      "developerName": "Switch Ports",
+      "developerName": "4.07 GB",
       "localizedDescription": "Super Mario Bros. Wonder — personal catalogue entry.",
       "version": "1.2.1",
       "versionDate": "2026-12-24",
@@ -274,7 +274,7 @@
     {
       "name": "Super Mario Odyssey",
       "bundleIdentifier": "org.nxnative.0100000000010000",
-      "developerName": "Switch Ports",
+      "developerName": "5.95 GB",
       "localizedDescription": "Super Mario Odyssey — personal catalogue entry.",
       "version": "1.4.1",
       "versionDate": "2026-12-24",
@@ -293,7 +293,7 @@
     {
       "name": "Super Mario Party Jamboree",
       "bundleIdentifier": "org.nxnative.0100965017338000",
-      "developerName": "Switch Ports",
+      "developerName": "6.67 GB",
       "localizedDescription": "Super Mario Party Jamboree — personal catalogue entry.",
       "version": "2.4.0",
       "versionDate": "2026-12-24",
@@ -312,7 +312,7 @@
     {
       "name": "Super Smash Bros. Ultimate",
       "bundleIdentifier": "org.nxnative.01006a800016e000",
-      "developerName": "Switch Ports",
+      "developerName": "19.48 GB",
       "localizedDescription": "Super Smash Bros. Ultimate — personal catalogue entry.",
       "version": "13.0.5",
       "versionDate": "2026-12-24",
@@ -331,7 +331,7 @@
     {
       "name": "The Legend of Zelda: Link's Awakening",
       "bundleIdentifier": "org.nxnative.01006bb00c6f0000",
-      "developerName": "Switch Ports",
+      "developerName": "4.17 GB",
       "localizedDescription": "The Legend of Zelda: Link's Awakening — personal catalogue entry.",
       "version": "1.1.0",
       "versionDate": "2026-12-24",
