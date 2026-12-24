@@ -1,7 +1,7 @@
 {
-  "name": "Switch Ports",
+  "name": "Switch/Switch 2 Ports to iOS",
   "identifier": "com.personal.switchports",
-  "subtitle": "Personal app collection",
+  "subtitle": "Ports made with NXNative",
   "description": "A personal catalogue of app entries.",
   "tintColor": "#6495ED",
   "apps": [
